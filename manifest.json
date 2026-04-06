@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Zen Focus",
+  "version": "1.0",
+  "description": "A zero-clutter, hyper-minimalist focus timer.",
+  "action": {
+    "default_popup": "index.html"
+  }
+}
